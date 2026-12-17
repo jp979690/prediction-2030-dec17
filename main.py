@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Revision: gate limits re-checked before submission.
 """Entry for The Funniest 2030 Prediction in One Line."""
 
 import os
